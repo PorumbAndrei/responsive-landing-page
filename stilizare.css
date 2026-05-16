@@ -1,0 +1,67 @@
+/**************************************      NAV BAR-ul       **********************************/
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 60px;
+    background-color: white;
+    font-family: Arial, sans-serif;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+    margin: 0;
+    padding: 0;
+}
+
+nav a {
+    text-decoration: none;
+    color: gray;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: black;
+}
+
+.menu-mobil {
+    display: flex;
+    align-items: center;
+    font-size: 14px;
+    font-weight: bold;
+    color: gray;
+    cursor: pointer;
+}
+
+.icon-hamburger-png {
+    width: 24px;
+    height: 24px;
+    object-fit: contain;
+}
+
+/**************************************      NAV BAR-ul     **********************************/
+
+.text-overlay {
+    position: absolute;
+
+    top: 14%;
+    left: 3%;
+
+    background-color: #38c172;
+}
+
+.hero-banner {
+    position: relative;
+}
+
+.bg-darker {
+    background-color: #030404
+}
